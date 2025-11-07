@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.out
+
+# Dataset (too large for git)
+data/
+dataset/
+!data/.gitkeep
+
+# Model outputs (too large)
+outputs/checkpoints/
+outputs/distillation/
+baseline_models/*.pt
+baseline_models/*.pth
+distilled_models/*.pt
+distilled_models/*.pth
+models_deployed/*.pt
+models_deployed/*.pth
+models_deployed/*.onnx
+
+# Keep directory structure but not large files
+!outputs/checkpoints/.gitkeep
+!outputs/distillation/.gitkeep
+!baseline_models/.gitkeep
+!distilled_models/.gitkeep
+!models_deployed/.gitkeep
+
+# Results (keep JSON but not images)
+outputs/visualizations/*.png
+outputs/visualizations/*.jpg
+outputs/screenshots/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.cache/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Large visualization outputs
+*.avi
+*.mp4
+*.gif
+
+# Keep empty directories
+!**/.gitkeep

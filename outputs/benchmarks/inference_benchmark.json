@@ -1,0 +1,27 @@
+{
+  "config": {
+    "device": "cuda",
+    "batch_size": 1,
+    "num_runs": 500,
+    "model": "outputs/distillation/mobilenet_v3_small_20251107_224203/best_student_model.pt",
+    "onnx": null
+  },
+  "results": [
+    {
+      "backend": "pytorch_eager",
+      "device": "cuda",
+      "avg_latency_ms": 7.269285799993668,
+      "std_latency_ms": 0.0,
+      "fps": 137.56509614752952,
+      "num_runs": 500
+    },
+    {
+      "backend": "torchscript",
+      "device": "cuda",
+      "avg_latency_ms": 3.0510903999966104,
+      "std_latency_ms": 0.0,
+      "fps": 327.7516785478106,
+      "num_runs": 500
+    }
+  ]
+}
